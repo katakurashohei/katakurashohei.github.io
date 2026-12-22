@@ -183,6 +183,27 @@ span.highlight {
   align-self: start;
 }
 
+/* Author list: gray, like patrickbaudisch.com; own name stays dark */
+.authors {
+  color: #666666;
+}
+
+.authors strong {
+  color: #161616;
+}
+
+.authors a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid #dddddd;
+}
+
+.authors a:hover,
+.authors a:focus {
+  color: #252525;
+  border-bottom-color: #888888;
+}
+
 /* Phone: image and title share the first row, authors and links go below */
 @media (max-width: 600px) {
   .paper {

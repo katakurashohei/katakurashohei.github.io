@@ -236,11 +236,28 @@ span.highlight {
   color: #666666;
 }
 
+/* Menu: sits below the page margin, then sticks to the top edge when scrolling */
+.menu {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-sizing: border-box;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Keep headings clear of the sticky menu when jumping to them */
+html {
+  scroll-padding-top: 56px;
+}
+
 nav {
   /* background-color: #fbf1c7; */
   /* background-color: #F2F2F2; */
-  background-color: #f6f6ef;
+  background-color: #e4e4d6;
   padding: 6px 8px;
+  box-shadow: 0 4px 0 #ffffff; /* white line separating the menu from content below */
 }
 
 /* Intro: full-width photo on top, then name and bio */

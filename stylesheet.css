@@ -257,7 +257,12 @@ nav {
   /* background-color: #F2F2F2; */
   background-color: #e4e4d6;
   padding: 6px 8px;
-  box-shadow: 0 4px 0 #ffffff; /* white line separating the menu from content below */
+  transition: box-shadow 0.2s;
+}
+
+/* Soft shadow, only once the page is scrolled (class set in index.html) */
+.menu.scrolled nav {
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
 }
 
 /* Intro: full-width photo on top, then name and bio */

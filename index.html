@@ -27,6 +27,18 @@
       
     </nav>
   </div>
+  <script>
+    // Show the menu shadow only when the menu is stuck to the top of a scrolled page
+    (function () {
+      var menu = document.querySelector('.menu');
+      function update() {
+        menu.classList.toggle('scrolled', window.scrollY > 0 && menu.getBoundingClientRect().top <= 0);
+      }
+      window.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', update);
+      update();
+    })();
+  </script>
   <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
     <tr style="padding:0px">
       <td style="padding:0px">
